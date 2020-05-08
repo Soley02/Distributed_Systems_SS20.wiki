@@ -2,7 +2,7 @@
 
 Under this wiki you will find examples and technical support for the lecture on distributed systems.
 
-[Introduction](https://github.com/Soley02/Distributed_Systems_SS20/wiki/1.-Introduction)
+[1. Introduction](https://github.com/Soley02/Distributed_Systems_SS20/wiki/1.-Introduction)
 
 [2. Overview and student projects](https://github.com/Soley02/Distributed_Systems_SS20/wiki/2.-Overview-and-student-projects)
 
