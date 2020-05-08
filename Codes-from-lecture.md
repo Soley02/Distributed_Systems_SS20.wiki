@@ -1,4 +1,4 @@
-### In the lower section you will find the codes for the first practical lecture.
+### In the lower section you will find the codes for the first practical lecture:
 
 Python Code: [Simple_Client](https://www.dropbox.com/s/opcom0n7tw1ulvp/simpleclient.py?dl=0)
 
