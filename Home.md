@@ -8,6 +8,8 @@
 
 [Socket Programming in Python Tutorial: Client, Server, and Peer](https://www.pubnub.com/blog/socket-programming-in-python-client-server-p2p/)
 
+[Socket Programming in Python (Guide)](https://realpython.com/python-sockets/)
+
 Under this wiki you will find examples and technical support for the lecture on distributed systems.
 
 [1. Introduction](https://github.com/Soley02/Distributed_Systems_SS20/wiki/1.-Introduction)
