@@ -1,5 +1,11 @@
 # Welcome to the Distributed_Systems_SS20 wiki!
 
+[Python Network Programming 10 - Multiple Client ](https://www.youtube.com/watch?v=Iu8_IpztiOU) Youtube Link
+
+[TCP/IP Socket Programming](https://www.youtube.com/watch?v=6jteAOmdsYg&list=PLhTjy8cBISErYuLZUvVOYsR1giva2payF)Youtube Link
+
+[Sockets Tutorial with Python 3 part 1 - sending and receiving data](https://www.youtube.com/watch?v=Lbfe3-v7yE0)Youtube Link
+
 Under this wiki you will find examples and technical support for the lecture on distributed systems.
 
 [1. Introduction](https://github.com/Soley02/Distributed_Systems_SS20/wiki/1.-Introduction)
