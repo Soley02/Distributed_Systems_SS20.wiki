@@ -6,6 +6,8 @@
 
 [Sockets Tutorial with Python 3 part 1 - sending and receiving data](https://www.youtube.com/watch?v=Lbfe3-v7yE0)Youtube Link
 
+[Socket Programming in Python Tutorial: Client, Server, and Peer](https://www.pubnub.com/blog/socket-programming-in-python-client-server-p2p/)
+
 Under this wiki you will find examples and technical support for the lecture on distributed systems.
 
 [1. Introduction](https://github.com/Soley02/Distributed_Systems_SS20/wiki/1.-Introduction)
