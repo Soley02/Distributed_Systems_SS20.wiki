@@ -11,3 +11,9 @@ Python Code: [Simple_Multi_Server](https://www.dropbox.com/s/io2j1terughb6kj/sim
 Python Code: [Simple_Pool_Server](https://www.dropbox.com/s/mx5gctihpxtcpmv/simplepoolserver.py?dl=0)
 
 Python Code: [Simple_Sever](https://www.dropbox.com/s/fy8ulr3rlp4r61w/simpleserver.py?dl=0)
+
+Python Code: [Ring](https://github.com/Soley02/Distributed_Systems_SS20/blob/Documents/ring.py)
+
+Python Code: [Vector_Clock](https://github.com/Soley02/Distributed_Systems_SS20/blob/Documents/vector_clock.py)
+
+Python Code: [Lamport_Clock](https://github.com/Soley02/Distributed_Systems_SS20/blob/Documents/lamport_clock.py)
