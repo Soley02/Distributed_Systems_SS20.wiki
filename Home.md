@@ -10,4 +10,4 @@ Under this wiki you will find examples and technical support for the lecture on 
 
 [4. Dynamic discovery](https://github.com/Soley02/Distributed_Systems_SS20/wiki/4.-Dynamic-discovery)
 
-[Codes from lecture](https://github.com/Soley02/Distributed_Systems_SS20/wiki/Code-from-Slides)
+[Codes from lecture](https://github.com/Soley02/Distributed_Systems_SS20/wiki/Codes-from-lecture)
